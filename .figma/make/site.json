@@ -1,0 +1,10 @@
+{
+  "description": "Shop curated luxury fashion, accessories, and new arrivals with product previews, wishlists, and easy cart checkout in an editorial boutique experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
